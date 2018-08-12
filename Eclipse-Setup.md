@@ -3,7 +3,7 @@
 * Open Eclipse and set your workspace. This path must be the same where you will clone the repository
 
 # Git Repositories window
-* Go to **Window **> **Show View** > **Other...**
+* Go to **Window** > **Show View** > **Other...**
 * Select **Git Repositories** from _Git folder_ and press **OK**
 * A new window is displayed at bottom-left of Eclipse window with the label _Git Repositories_
 
@@ -15,10 +15,20 @@
 * Authenticate with your Github account in the Authentication area and **_NEXT_**
 
 # Branch selection
-* Both option must be selected **desa **and **master**
+* Both option must be selected **desa** and **master**
 
 # Local Destionation
 * Directory: Must be the same that Eclipse workspace
 * Initial branch: **Must be desa**
+
+**Finish**
+
+# Import project
+* Select **Import** option from _File_
+* Select **Project from Git** option into _Git_ folder. **Next**
+* Select **Existing local repository** option. **Next**
+* Must be a folder with the repository name: **ort-12b-taller**. Select it and **Next**
+* Select **Import existing Eclipse projects** option. **Next**
+* Select the projects. 
 
 **Finish**
