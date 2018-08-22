@@ -13,6 +13,9 @@
 * Verify the following information:
 `Host: github.com` - `Repository path: /user/ort-12b-taller1.git` - `Protocol: https`
 * Authenticate with your Github account in the Authentication area and **_NEXT_**
+* **Note**: If you had an issue with Authentication to git or SSL certificate, do this: open Powershell as Administrator and execute this: `git config --global http.sslVerify false` then repeat the Clone Repository process.
+
+
 
 # Branch selection
 * Both option must be selected **desa** and **master**
